@@ -1,7 +1,7 @@
-hardware/*.lck
-hardware/*.bak
-hardware/production/
-hardware/watch-backups/
-hardware/fp-info-cache
+hardware/pcb/*.lck
+hardware/pcb/*.bak
+hardware/pcb/production/
+hardware/pcb/watch-backups/
+hardware/pcb/fp-info-cache
 
 software/bin/
