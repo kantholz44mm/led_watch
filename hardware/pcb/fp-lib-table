@@ -4,4 +4,5 @@
 	(lib (name "KXOB25-04X1TF") (type "KiCad") (uri "${KIPRJMOD}/lib/KXOB25-04X1TF/KXOB25-04X1TF.pretty") (options "") (descr ""))
 	(lib (name "Keystone3026") (type "KiCad") (uri "${KIPRJMOD}/lib/Keystone3026/Keystone3026.pretty") (options "") (descr ""))
 	(lib (name "LIR2016_Solderable90Degrees") (type "KiCad") (uri "${KIPRJMOD}/lib/LIR2016_Solderable90Degrees.pretty") (options "") (descr ""))
+	(lib (name "SolderedLipo") (type "KiCad") (uri "${KIPRJMOD}/lib/SolderedLipo.pretty") (options "") (descr ""))
 )
