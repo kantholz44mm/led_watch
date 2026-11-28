@@ -9956,7 +9956,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN6"
 		(shape input)
-		(at 351.79 212.09 0)
+		(at 351.79 214.63 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9966,7 +9966,7 @@
 		)
 		(uuid "26d3716a-33e7-4f1e-952a-ae0d99cf7311")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 212.09 0)
+			(at 376.6675 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10196,7 +10196,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN5"
 		(shape input)
-		(at 351.79 209.55 0)
+		(at 351.79 217.17 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10206,7 +10206,7 @@
 		)
 		(uuid "4a2a9b9b-9ab4-4552-ab0c-b13b06770c83")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 209.55 0)
+			(at 376.6675 217.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10532,7 +10532,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN7"
 		(shape input)
-		(at 351.79 214.63 0)
+		(at 351.79 212.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10542,7 +10542,7 @@
 		)
 		(uuid "9513aca3-7ecb-4c68-b922-70b4a1782c16")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 214.63 0)
+			(at 376.6675 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10604,7 +10604,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN3"
 		(shape input)
-		(at 351.79 224.79 0)
+		(at 351.79 222.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10614,7 +10614,7 @@
 		)
 		(uuid "ab2bf7b3-bc49-4f6a-9607-28b3677705ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 224.79 0)
+			(at 376.6675 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10628,7 +10628,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN10"
 		(shape input)
-		(at 351.79 232.41 0)
+		(at 351.79 234.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10638,7 +10638,7 @@
 		)
 		(uuid "c1d71a06-6641-48b7-b478-f45024cce684")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 232.41 0)
+			(at 377.877 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10676,30 +10676,6 @@
 	)
 	(global_label "LED_SOURCE_COLUMN1"
 		(shape input)
-		(at 351.79 219.71 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c3104630-5a6e-485b-b05f-907f909dac02")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_SOURCE_COLUMN2"
-		(shape input)
 		(at 351.79 227.33 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10708,7 +10684,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c321566a-2348-4d4a-9378-9a23a75c719c")
+		(uuid "c3104630-5a6e-485b-b05f-907f909dac02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 376.6675 227.33 0)
 			(hide yes)
@@ -10722,9 +10698,33 @@
 			)
 		)
 	)
+	(global_label "LED_SOURCE_COLUMN2"
+		(shape input)
+		(at 351.79 224.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c321566a-2348-4d4a-9378-9a23a75c719c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 376.6675 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "LED_SOURCE_COLUMN4"
 		(shape input)
-		(at 351.79 222.25 0)
+		(at 351.79 219.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10734,7 +10734,7 @@
 		)
 		(uuid "c91ff80f-a680-4a38-86c6-a4eff7db6327")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 222.25 0)
+			(at 376.6675 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10868,7 +10868,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN11"
 		(shape input)
-		(at 351.79 237.49 0)
+		(at 351.79 232.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10878,7 +10878,7 @@
 		)
 		(uuid "e92af605-38da-46fe-9860-1928dc4b26d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 377.877 237.49 0)
+			(at 376.6675 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10964,7 +10964,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN9"
 		(shape input)
-		(at 351.79 234.95 0)
+		(at 351.79 237.49 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10974,7 +10974,7 @@
 		)
 		(uuid "f474a7d5-7f37-4b03-b0a0-39ca327f6c33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 377.877 234.95 0)
+			(at 377.877 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11036,7 +11036,7 @@
 	)
 	(global_label "LED_SOURCE_COLUMN8"
 		(shape input)
-		(at 351.79 217.17 0)
+		(at 351.79 209.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11046,7 +11046,7 @@
 		)
 		(uuid "fe5d1908-0fd1-4bdb-9928-6f2706bbd1b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 217.17 0)
+			(at 376.6675 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
