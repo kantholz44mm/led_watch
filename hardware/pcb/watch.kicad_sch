@@ -6202,6 +6202,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 199.39) (xy 218.44 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b003210-f756-43a6-b7e2-77b87b70ccb3")
+	)
+	(wire
+		(pts
 			(xy 740.41 361.95) (xy 740.41 367.03)
 		)
 		(stroke
@@ -7819,6 +7829,16 @@
 			(type default)
 		)
 		(uuid "8dd6b4fa-43ce-40c6-8917-10215c53c40f")
+	)
+	(wire
+		(pts
+			(xy 218.44 186.69) (xy 218.44 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f7c7b0d-4750-414f-a2e1-07f239b0adb2")
 	)
 	(wire
 		(pts
@@ -12533,6 +12553,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 218.44 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "227760c2-063f-461c-b220-df0aa5dd41c0")
+		(property "Reference" "#PWR06"
+			(at 218.44 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 218.44 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 218.44 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebed00b1-33de-47bd-ab54-8f042be938ae")
+		)
+		(instances
+			(project "watch"
+				(path "/5696180f-b96f-4625-ae80-d016d24cf0b0"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 330.2 257.81 0)
 		(unit 1)
@@ -14943,6 +15041,98 @@
 			(project "watch"
 				(path "/5696180f-b96f-4625-ae80-d016d24cf0b0"
 					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50abea16-9cbe-4dfc-b0f0-c20a3d1f7366")
+		(property "Reference" "R13"
+			(at 212.09 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 210.82 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 216.662 195.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25805"
+			(at 218.44 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1382a35c-f896-4d2b-8ea0-4a021a5b3dbd")
+		)
+		(pin "1"
+			(uuid "3a31048e-ff47-4981-a3f6-236e5b202f0b")
+		)
+		(instances
+			(project "watch"
+				(path "/5696180f-b96f-4625-ae80-d016d24cf0b0"
+					(reference "R13")
 					(unit 1)
 				)
 			)
