@@ -9966,6 +9966,30 @@
 			)
 		)
 	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 351.79 224.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1663137e-b425-4a73-8805-9a53b7169cc4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 362.3347 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "I2C_SDA"
 		(shape input)
 		(at 394.97 364.49 0)
@@ -10155,30 +10179,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED_SINK_ROW1_GPIO"
-		(shape input)
-		(at 308.61 224.79 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3cd1ce0d-5e97-4aed-a4aa-93da4d1376c0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 285.1234 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -10566,6 +10566,78 @@
 			)
 		)
 	)
+	(global_label "LED_SINK_ROW1_GPIO"
+		(shape input)
+		(at 308.61 234.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "863be212-6d1c-4c3b-bbc4-becb9e21b826")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 285.1234 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "LED_SOURCE_COLUMN2"
+		(shape input)
+		(at 308.61 224.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8972cc32-585d-4e9d-81db-be1a8b3f4d94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.7325 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "LED_SINK_ROW0_GPIO"
+		(shape input)
+		(at 308.61 237.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b7d3a04-f19a-49c0-92d7-705c9d20b18d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 285.1234 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "LED_SOURCE_COLUMN11"
 		(shape input)
 		(at 580.39 129.54 180)
@@ -10614,6 +10686,30 @@
 			)
 		)
 	)
+	(global_label "LED_SOURCE_COLUMN3"
+		(shape input)
+		(at 308.61 222.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "996f3a15-8723-47ec-8b85-be202b0a39cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.7325 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SWDIO"
 		(shape input)
 		(at 273.05 74.93 180)
@@ -10659,30 +10755,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "LED_SOURCE_COLUMN3"
-		(shape input)
-		(at 351.79 222.25 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ab2bf7b3-bc49-4f6a-9607-28b3677705ff")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -10758,30 +10830,6 @@
 			)
 		)
 	)
-	(global_label "LED_SOURCE_COLUMN2"
-		(shape input)
-		(at 351.79 224.79 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c321566a-2348-4d4a-9378-9a23a75c719c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 376.6675 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "LED_SOURCE_COLUMN4"
 		(shape input)
 		(at 351.79 219.71 0)
@@ -10806,19 +10854,19 @@
 			)
 		)
 	)
-	(global_label "I2C_SCL"
+	(global_label "I2C_SDA"
 		(shape input)
-		(at 308.61 234.95 180)
+		(at 351.79 222.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "cde15368-dfd9-4f32-9b78-843a9095b56c")
+		(uuid "cabcd286-c234-43fe-889c-bd842ce97962")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 298.0653 234.95 0)
+			(at 362.3952 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10826,7 +10874,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -10851,30 +10899,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "I2C_SDA"
-		(shape input)
-		(at 308.61 237.49 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e3678dbc-488d-4242-a094-54bc3532bb8d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 298.0048 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -10947,30 +10971,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED_SINK_ROW0_GPIO"
-		(shape input)
-		(at 308.61 222.25 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ea8ece3a-1936-4f29-bac3-eeffb7dbba19")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 285.1234 222.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
